@@ -1,0 +1,317 @@
+:root {
+  /* Main Colors */
+  --primary-color: #264653;
+  --secondary-color: #2A9D8F;
+  --accent-color: #E9C46A;
+  --highlight-color: #F4A261;
+  
+  /* Background Colors */
+  --background-color: #F8F9FA;
+  --card-background: #FFFFFF;
+  --nav-background: linear-gradient(135deg, #264653 0%, #2A9D8F 100%);
+  
+  /* Text Colors */
+  --text-color: #2D3436;
+  --light-text: #636E72;
+  --white-text: #FFFFFF;
+  
+  /* Status Colors */
+  --success-color: #2A9D8F;
+  --warning-color: #E9C46A;
+  --error-color: #E76F51;
+  --info-color: #E76F51;
+  
+  /* UI Elements */
+  --border-color: #DFE6E9;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --hover-shadow: rgba(0, 0, 0, 0.2);
+  
+  /* Gradients */
+  --primary-gradient: linear-gradient(135deg, #264653 0%, #2A9D8F 100%);
+  --accent-gradient: linear-gradient(135deg, #E9C46A 0%, #F4A261 100%);
+  --success-gradient: linear-gradient(135deg, #2A9D8F 0%, #55EFC4 100%);
+  --warning-gradient: linear-gradient(135deg, #E9C46A 0%, #F4A261 100%);
+  --error-gradient: linear-gradient(135deg, #E76F51 0%, #FF7675 100%);
+  --action-button-gradient: linear-gradient(135deg, #E76F51 0%, #E63946 100%);
+  
+  /* Shadows */
+  --card-shadow: 0 4px 6px var(--shadow-color);
+  --hover-shadow: 0 6px 12px var(--hover-shadow);
+  --nav-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+code {
+  font-family: 'Fira Code', source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+button {
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 12px 24px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--hover-shadow);
+}
+
+input, textarea, select {
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px 16px;
+  transition: all var(--transition-normal);
+  font-size: 16px;
+  background-color: var(--card-background);
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #E76F51;
+  box-shadow: 0 0 0 3px rgba(231, 111, 81, 0.2);
+}
+
+a {
+  color: #E76F51;
+  text-decoration: none;
+  transition: all var(--transition-normal);
+  font-weight: 500;
+}
+
+a:hover {
+  color: #E63946;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card {
+  background: var(--card-background);
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  padding: 24px;
+  margin-bottom: 24px;
+  transition: all var(--transition-normal);
+  border: 1px solid var(--border-color);
+}
+
+.card:hover {
+  box-shadow: var(--hover-shadow);
+  transform: translateY(-4px);
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background: var(--action-button-gradient);
+  color: var(--white-text);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: var(--action-button-gradient);
+  color: var(--white-text);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background: var(--action-button-gradient);
+  color: var(--white-text);
+}
+
+.btn-danger:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+  transform: translateY(-2px);
+}
+
+.alert {
+  padding: 16px 24px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  border-left: 4px solid;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alert-success {
+  background-color: rgba(0, 184, 148, 0.1);
+  border-color: var(--success-color);
+  color: var(--success-color);
+}
+
+.alert-error {
+  background-color: rgba(233, 69, 96, 0.1);
+  border-color: var(--error-color);
+  color: var(--error-color);
+}
+
+.alert-warning {
+  background-color: rgba(253, 203, 110, 0.1);
+  border-color: var(--warning-color);
+  color: var(--warning-color);
+}
+
+.alert-info {
+  background-color: rgba(231, 111, 81, 0.1);
+  border-color: #E76F51;
+  color: #E76F51;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--highlight-color);
+}
+
+/* Action Buttons (Raise, Claim, Sign-in, etc.) */
+.action-button {
+  background: var(--action-button-gradient);
+  color: var(--white-text);
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: var(--card-shadow);
+}
+
+.action-button:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+  transform: translateY(-2px);
+  box-shadow: var(--hover-shadow);
+}
+
+/* Update all button classes to use action-button styles */
+.btn-primary,
+.btn-secondary,
+.btn-danger,
+.submit-button,
+.claim-button,
+.help-button,
+.sign-in-button,
+.sign-up-button {
+  composes: action-button;
+}
+
+/* Specific button overrides */
+.btn-primary {
+  background: var(--action-button-gradient);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+}
+
+.btn-secondary {
+  background: var(--action-button-gradient);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+}
+
+.btn-danger {
+  background: var(--action-button-gradient);
+}
+
+.btn-danger:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+}
+
+/* Form buttons */
+.submit-button {
+  background: var(--action-button-gradient);
+  width: 100%;
+  max-width: 200px;
+  margin: 20px auto;
+}
+
+.submit-button:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+}
+
+/* Navigation buttons */
+.sign-in-button,
+.sign-up-button {
+  background: var(--action-button-gradient);
+  margin: 0 10px;
+}
+
+.sign-in-button:hover,
+.sign-up-button:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+}
+
+/* Claim and Help buttons */
+.claim-button,
+.help-button {
+  background: var(--action-button-gradient);
+  margin: 10px 0;
+}
+
+.claim-button:hover,
+.help-button:hover {
+  background: linear-gradient(135deg, #E63946 0%, #E76F51 100%);
+}
